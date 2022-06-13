@@ -24,7 +24,7 @@ Must have correct email id and password.
 
 4. Enter your **Password** and then tap on **Next**.
 
-<img src="https://user-images.githubusercontent.com/107237554/173334465-b34e871f-3a6b-4b9e-a10a-367b6fc7e0b6.jpeg" width="200" />
+<img src="https://user-images.githubusercontent.com/107237554/173339299-8a350cf6-9451-42b0-aa49-2a0a9a35d3ee.jpeg" width="200" />
 
 5. Now set up this device for yourself or a member of your Google family Group and then tap on **Next**.
 
@@ -32,12 +32,14 @@ Must have correct email id and password.
 
 6. Tap **I Agree** on the Google Terms of Service screen.
 
-<img src="https://user-images.githubusercontent.com/107237554/173337705-b7d34662-1fc1-4012-9b1e-dd3fd95c93ff.jpeg" width="200" />
+<img src="https://user-images.githubusercontent.com/107237554/173339428-b41ca88d-5ea7-4169-8528-e7739e63da04.jpeg" width="200" />
 
 7. Tap on **More** and then **Accept** after reading the Privacy Polices on the Screen.
 
 <img src="https://user-images.githubusercontent.com/107237554/173337716-d224e22f-787e-4119-9645-52299a04c451.jpeg" width="200" />
 
+### Result
+On finishing you will be returned to the _Google_ page in settings.
 
 
 
