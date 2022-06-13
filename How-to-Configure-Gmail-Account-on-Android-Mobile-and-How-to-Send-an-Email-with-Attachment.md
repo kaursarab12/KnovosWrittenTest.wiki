@@ -41,9 +41,7 @@ Must have correct email id and password.
 ### Result
 On finishing you will be returned to the _Google_ page in settings.
 
-
-
-
+<img src="https://user-images.githubusercontent.com/107237554/173339873-4548442a-472d-4177-b1e4-3d14dea56b42.jpeg" width="200" />
 
 
 
