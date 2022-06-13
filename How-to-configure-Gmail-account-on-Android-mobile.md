@@ -1,6 +1,6 @@
 # Configure Gmail account on android mobile device(Phone, Tablet)
 
-Here is a short user manual which allows you to configure **Gmail Account** on Android Mobile.
+Here is a short user manual which allows you to configure **Gmail Account** on android device.
 
 ## Prerequisites 
 
