@@ -7,7 +7,7 @@ Here is a short user manual which allows you to configure **Gmail account** on a
 Must have correct email id and password.
 
 ## Steps
-1. Open **Settings** app on your device. Tap on the **Google** Option.
+1. Open **Settings** app on your device. Tap on the **Google** option.
 
 <img src="https://github.com/kaursarab12/KnovosWrittenTest/blob/main/WhatsApp%20Image%202022-06-13%20at%202.57.40%20PM.jpeg" width="200" />
 
@@ -34,7 +34,7 @@ Must have correct email id and password.
 
 <img src="https://user-images.githubusercontent.com/107237554/173339428-b41ca88d-5ea7-4169-8528-e7739e63da04.jpeg" width="200" />
 
-7. Tap on **More** and then **Accept** after reading the Privacy Polices on the Screen.
+7. Tap on **More** and then **Accept** after reading the Privacy Polices on the screen.
 
 <img src="https://user-images.githubusercontent.com/107237554/173337716-d224e22f-787e-4119-9645-52299a04c451.jpeg" width="200" />
 
