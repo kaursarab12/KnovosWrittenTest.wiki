@@ -13,4 +13,4 @@ Must have correct email id and password.
 
 <img src="https://github.com/kaursarab12/KnovosWrittenTest/blob/main/WhatsApp%20Image%202022-06-13%20at%203.09.10%20PM.jpeg" width="200" />
 
-2. 
+2. Tap Sign in
