@@ -26,6 +26,19 @@ Must have correct email id and password.
 
 <img src="https://user-images.githubusercontent.com/107237554/173334465-b34e871f-3a6b-4b9e-a10a-367b6fc7e0b6.jpeg" width="200" />
 
+5. Now set up this device for yourself or a member of your Google family Group and then tap on **Next**.
+
+<img src="https://user-images.githubusercontent.com/107237554/173337708-51498f24-a83d-43eb-bec6-9aa49b244199.jpeg" width="200" />
+
+6. Tap **I Agree** on the Google Terms of Service screen.
+
+<img src="https://user-images.githubusercontent.com/107237554/173337705-b7d34662-1fc1-4012-9b1e-dd3fd95c93ff.jpeg" width="200" />
+
+7. Tap on **More** and then **Accept** after reading the Privacy Polices on the Screen.
+
+<img src="https://user-images.githubusercontent.com/107237554/173337716-d224e22f-787e-4119-9645-52299a04c451.jpeg" width="200" />
+
+
 
 
 
