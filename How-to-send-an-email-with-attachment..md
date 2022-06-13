@@ -31,8 +31,9 @@ Attachment size limit on a Gmail account is 25 MB
 
 <img src="https://user-images.githubusercontent.com/107237554/173377674-c3a96f3e-2cf5-4819-b982-3772a8da6c1f.jpeg" width="200" />
 
-The message and its attachment will be delivered to the recipient.
+
 6. Tap the send button present on the top right corner of the screen.
 
 <img src="https://user-images.githubusercontent.com/107237554/173377791-b1c16b88-021a-410f-8f34-1a17bf4eb440.jpeg" width="200" />
  
+The message and its attachment will be delivered to the recipient.
