@@ -26,7 +26,7 @@ Must have correct email id and password.
 
 <img src="https://user-images.githubusercontent.com/107237554/173339299-8a350cf6-9451-42b0-aa49-2a0a9a35d3ee.jpeg" width="200" />
 
-5. Now set up this device for yourself or a member of your Google family Group and then tap on **Next**.
+5. Now set up this device for yourself or a member of your Google family group and then tap on **Next**.
 
 <img src="https://user-images.githubusercontent.com/107237554/173337708-51498f24-a83d-43eb-bec6-9aa49b244199.jpeg" width="200" />
 
