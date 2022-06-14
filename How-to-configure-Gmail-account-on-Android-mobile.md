@@ -45,3 +45,5 @@ On finishing you will be returned to the _Google_ page in Settings.
 
 
 
+How to send an email with attachment. Click here 
+ https://github.com/kaursarab12/KnovosWrittenTest/wiki/How-to-send-an-email-with-attachment.
